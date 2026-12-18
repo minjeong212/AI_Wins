@@ -1,0 +1,11 @@
+Secure MCP Filesystem Server running on stdio
+Effective allowed directories (from the command line):
+  C:\Users\ê´‘ì•ˆ_14\Desktop\1214 AI\DAY5\mcp_server\sandbox_agent
+Installed 47 packages in 1.31s
+HTTP Request: GET https://example.com/robots.txt "HTTP/1.1 404 Not Found"
+HTTP Request: GET https://example.com/ "HTTP/1.1 200 OK"
+mcp-server-fetch: installing Readability.js's dependencies with npm in C:\Users\±¤¾È_14\AppData\Local\uv\cache\archive-v0\n5E3Qq2rjRaBPxPp\Lib\site-packages\readabilipy\javascript (first use; this contacts the npm registry)
+
+added 31 packages in 8s
+Tool 'fetch' failed: 'Error executing tool fetch: Refused to fetch http://127.0.0.1:58746/robots.txt: 127.0.0.1 resolves to 127.0.0.1, which is not a public address. Start the server with --allow-private-ips to allow private, loopback and link-local addresses.'
+Tool 'fetch' failed: 'Error executing tool fetch: Refused to fetch http://127.0.0.1:58746/robots.txt: 127.0.0.1 resolves to 127.0.0.1, which is not a public address. Start the server with --allow-private-ips to allow private, loopback and link-local addresses.'
